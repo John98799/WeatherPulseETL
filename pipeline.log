@@ -1,0 +1,6 @@
+2026-03-05 17:40:30,735 - INFO - Pipeline execution started.
+2026-03-05 17:40:31,580 - INFO - Data fetched successfully.
+2026-03-05 17:40:31,587 - INFO - Raw data saved successfully.
+2026-03-05 17:40:31,592 - INFO - Data transformed successfully.
+2026-03-05 17:40:31,595 - INFO - Processed data saved successfully.
+2026-03-05 17:40:31,596 - INFO - Pipeline execution completed successfully.
